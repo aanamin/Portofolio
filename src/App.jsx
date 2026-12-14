@@ -626,6 +626,62 @@ return (
                      </div>
                      <div>
                         <h3 className="text-2xl font-black text-slate-900">Website Developer</h3>
+                        <p className="text-lg font-bold text-emerald-600 mt-1">Emtek Media</p>
+                        <div className="flex items-center gap-2 text-slate-400 text-sm mt-2 font-medium">
+                           <i className="ri-map-pin-line"></i> Jakarta, Indonesia
+                        </div>
+                     </div>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                     <span
+                        className="px-4 py-1.5 bg-emerald-50 text-emerald-700 border border-emerald-100 rounded-full text-xs font-bold uppercase">Aug 2026 - now</span>
+                     <span
+                        className="px-4 py-1.5 bg-indigo-50 text-indigo-700 border border-indigo-100 rounded-full text-xs font-bold uppercase">Internship</span>
+                  </div>
+               </div>
+               <div className="grid md:grid-cols-2 gap-12">
+                  <div>
+                     <h4 className="flex items-center gap-2 text-sm font-black uppercase text-slate-900 mb-6"><span
+                           className="w-2 h-2 bg-indigo-600 rounded-full"></span> Key Responsibilities</h4>
+                     <ul className="space-y-4">
+                        <li className="flex items-start gap-3 text-slate-600 leading-relaxed">
+                           <i className="ri-check-line text-xl text-emerald-500 font-bold shrink-0 mt-0.5"></i>
+                           <span>Developed and maintained an internal web-based IT service request management application to streamline request submissions across business divisions.</span>
+                        </li>
+                        <li className="flex items-start gap-3 text-slate-600 leading-relaxed">
+                           <i className="ri-check-line text-xl text-emerald-500 font-bold shrink-0 mt-0.5"></i>
+                           <span>Contributed to frontend and backend development, implementing application features based on internal business requirements.</span>
+                        </li>
+                        <li className="flex items-start gap-3 text-slate-600 leading-relaxed">
+                           <i className="ri-check-line text-xl text-emerald-500 font-bold shrink-0 mt-0.5"></i>
+                           <span>Collaborated with team members to troubleshoot application issues and improve existing functionalities</span>
+                        </li>
+                     </ul>
+                  </div>
+                  <div>
+                     <h4 className="flex items-center gap-2 text-sm font-black uppercase text-slate-900 mb-6"><span
+                           className="w-2 h-2 bg-blue-500 rounded-full"></span> Technologies</h4>
+                     <div className="flex flex-wrap gap-2">
+                        {["Laravel", "PHP", "Postgre", "Bootstrap", "Vue.Js"].map((tech) => (
+                        <span key={tech}
+                           className="px-4 py-2 bg-slate-50 text-slate-600 border border-slate-200 rounded-xl text-sm font-bold hover:border-indigo-300 hover:text-indigo-600 transition-colors cursor-default">{tech}</span>
+                        ))}
+                     </div>
+
+                  </div>
+               </div>
+            </div>
+            <div
+               className="relative z-10 w-full bg-white rounded-[2.5rem] p-8 md:p-10 border border-slate-200 shadow-sm hover:shadow-xl transition-shadow duration-300">
+               <div
+                  className="flex flex-col md:flex-row justify-between items-start gap-6 border-b border-slate-100 pb-8 mb-8">
+                  <div className="flex gap-6 items-center">
+                     <div
+                        className="w-20 h-20 bg-white border border-slate-100 rounded-2xl flex items-center justify-center p-3 shadow-sm">
+                        <i className="ri-building-2-fill text-4xl text-indigo-600"></i>
+                     </div>
+                     <div>
+                        <h3 className="text-2xl font-black text-slate-900">Website Developer</h3>
                         <p className="text-lg font-bold text-emerald-600 mt-1">UPZ PT Semen Padang</p>
                         <div className="flex items-center gap-2 text-slate-400 text-sm mt-2 font-medium">
                            <i className="ri-map-pin-line"></i> Padang City, West Sumatra
